@@ -1,0 +1,14 @@
+venv/
+.env
+.env.*
+.pytest_cache/
+__pycache__/
+*.pyc
+.DS_Store
+.cursor/
+*.webm
+*.log
+
+# Streamlit artifacts often generate large recordings
+streamlit-*.webm
+
